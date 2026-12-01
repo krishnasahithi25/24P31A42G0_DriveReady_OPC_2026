@@ -1,0 +1,36 @@
+2026-12-01 23:30:00,789 HTTP Request: GET https://chroma-onnx-models.s3.amazonaws.com/all-MiniLM-L6-v2/onnx.tar.gz "HTTP/1.1 200 OK"
+2026-12-01 23:32:43,897 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:32:43,921 supervisor -> travel_advisor (User asks a travel-related question about guarantees on weather or flight prices.)
+2026-12-01 23:32:44,403 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:32:45,733 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:32:46,861 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-01 23:39:00,815 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:39:00,842 supervisor -> travel_advisor (User asks a travel-related question about guarantees on weather or flight prices.)
+2026-12-01 23:39:01,263 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:39:02,673 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:39:03,292 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:39:03,295 travel_advisor: trip=None
+2026-12-01 23:39:03,298 supervisor -> FINISH (traveler answered)
+2026-12-01 23:39:34,229 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:39:34,233 supervisor -> travel_advisor (User is requesting travel advice/suggestions for a trip.)
+2026-12-01 23:39:34,867 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:39:35,846 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:39:36,466 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:39:36,470 travel_advisor: trip={'name': 'Kiran', 'destination': 'Goa', 'dates': '10 Jan to 13 Jan', 'budget': 'budget', 'travelers': 2}
+2026-12-01 23:39:37,176 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:39:37,178 supervisor -> operations (A complete trip plan exists (has_trip true) and hasn't been processed yet.)
+2026-12-01 23:39:44,013 owner_approval: approved=True
+2026-12-01 23:39:44,017 operations: saved trip for Kiran to Goa
+2026-12-01 23:39:44,019 supervisor -> FINISH (trip plan handled)
+2026-12-01 23:40:02,398 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:40:02,429 supervisor -> travel_advisor (User is asking for travel suggestions and details for a trip, which falls under travel_advisor.)
+2026-12-01 23:40:03,302 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:40:04,031 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:40:05,214 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:40:06,117 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:40:06,138 travel_advisor: trip={'name': 'Kiran', 'destination': 'Goa', 'dates': '10 Jan to 13 Jan', 'budget': 'budget', 'travelers': 2}
+2026-12-01 23:40:06,884 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:40:06,887 supervisor -> operations (A complete trip plan exists (has_trip true) and hasn't been processed yet.)
+2026-12-01 23:40:13,660 owner_approval: approved=False
+2026-12-01 23:40:13,662 decline: owner said no
+2026-12-01 23:40:13,663 supervisor -> FINISH (trip plan handled)
