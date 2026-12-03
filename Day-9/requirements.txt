@@ -1,0 +1,11 @@
+# requirements.txt
+langchainS
+langchain-groq
+langgraph
+chromadb
+python-dotenv
+pydantic
+python-telegram-bot
+gspread
+python-telegram-bot
+gspread
